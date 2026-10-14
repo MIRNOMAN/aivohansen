@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+.env*
+*.log
+next-env.d.ts
+*.tsbuildinfo
+
+# copied from node_modules by scripts/copy-maplibre-worker.mjs
+/public/maplibre/
+
+.vercel
