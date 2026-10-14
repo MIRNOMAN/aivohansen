@@ -4,12 +4,12 @@
   "private": true,
   "scripts": {
     "predev": "node scripts/copy-maplibre-worker.mjs",
-    "dev": "next dev -p 3000",
+    "dev": "node init && next dev -p 3000",
     "prebuild": "node scripts/copy-maplibre-worker.mjs",
-    "build": "next build",
-    "start": "next start",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "typecheck": "tsc --noEmit",
-    "build:geo": "node scripts/build-maplibre-geo.mjs"
+    "build:geo": "node init && node scripts/build-maplibre-geo.mjs"
   },
   "dependencies": {
     "d3-selection": "^3.0.0",

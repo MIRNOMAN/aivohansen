@@ -1,7 +1,6 @@
-node_modules
-.next
+/node_modules
+/.next
 out
-.env*
 *.log
 next-env.d.ts
 *.tsbuildinfo
@@ -10,3 +9,4 @@ next-env.d.ts
 /public/maplibre/
 
 .vercel
+config.bat
